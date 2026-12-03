@@ -4,7 +4,7 @@ CoolPlant runs an hourly, full-year (8,760 h) energy and water model of a water-
 
 > **This is an educational model.** It uses textbook relationships and stated assumptions. It has **not** been validated against a real facility, and its absolute numbers should not be used for design.
 
-**Live demo:** https://shuhamcj.github.io/coolplant/
+**Live demo:** https://shubhamcjadhav.github.io/coolplant/
 
 ![CoolPlant: summary cards, plant mode timeline, selected-hour readout and animated plant schematic for Ashburn, VA](docs/screenshot.png)
 
@@ -287,9 +287,9 @@ npm run fetch-weather -- ashburn # refresh one city
 2. In the repo, open **Settings → Pages → Build and deployment** and set **Source** to **GitHub Actions**.
 3. Push to `main`. The workflow in `.github/workflows/deploy.yml` installs dependencies, runs the tests, builds, and publishes `dist/`.
 
-`vite.config.ts` sets `base: '/coolplant/'`, so the build is served from `https://shuhamcj.github.io/coolplant/`. If you fork under a different repo name, change `base` to match.
+`vite.config.ts` sets `base: '/coolplant/'`, so the build is served from `https://shubhamcjadhav.github.io/coolplant/`. If you fork under a different repo name, change `base` to match.
 
-Live site: https://shuhamcj.github.io/coolplant/
+Live site: https://shubhamcjadhav.github.io/coolplant/
 
 ## License
 
